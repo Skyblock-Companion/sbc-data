@@ -1,0 +1,16 @@
+{
+    "1_21_5": {
+        "items": "8534e58834a3d9f3cef80a8dba37cbcfb36c3026",
+        "id_overlays": "867765ab96bd8c45abedc6c32f6fb2cd41e0a8c7",
+        "pets": "583923435f36687f2e9f907bc3dd20c74ec4f456",
+        "recipes": "562c9f2194b970b15348b788cb6707b075911719",
+        "mobs": "7a221195f0f9858d1c2af980440336f7717a68da",
+        "runes": "b5e401e9e18462626c06fa7d3dec33d5d6ff0bb0",
+        "enchantments": "53da44526c1d0d5b499f780a43fa7ac7d99f7be1",
+        "potions": "d08e9b67861e81e24293714fa6a36582bcea3380",
+        "attributes": "ba799b440cd204de92f4ee8e017c5c1cb68038b1"
+    },
+    "constants": "7f5c665a621c2b7b01ee3d0e45167f1e3c625594",
+    "reforge_stones": "82a827e16aacdd6e31b3924b4a1bb2f491e447a4",
+    "parents": "d2b3b83776f70660a1ecafc8a30d19a1d7e35b8b"
+}
