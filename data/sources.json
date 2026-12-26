@@ -1,0 +1,21 @@
+{
+ "hypixel": {
+  "from": "https://api.hypixel.net/v2/resources/skyblock/collections"
+ },
+ "maps": {
+  "commit": "091fe6ec3d3f58567e8657ac4c158a680a3dbb5f",
+  "from": "https://github.com/meowdding/meowdding-repo"
+ },
+ "neu": {
+  "commit": "ae8fbd914180c28ed149d7c2ec804c19838e2f43",
+  "from": "https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO"
+ },
+ "repo": {
+  "commit": "93af37e19ebb2859cf6d14483b046bbbe271a7de",
+  "from": "https://github.com/SkyblockAPI/Repo"
+ },
+ "skyhanni": {
+  "commit": "a3d060a937dd47c0c3468002e5e733bd08d9c602",
+  "from": "https://github.com/SkyHanniStudios/SkyHanni-REPO"
+ }
+}

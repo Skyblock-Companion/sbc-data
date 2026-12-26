@@ -1,0 +1,335 @@
+{
+  "bingo_tips": {
+    "Goblin Slayer (Community Goal)": {
+      "difficulty": "Medium",
+      "note": [
+        "Kill Goblins"
+      ],
+      "guide": [
+        "For this you need access to the Dwarven Mines",
+        "and a combat set like Ender Armor and a Void Sword."
+      ]
+    },
+    "Scarf Offensive (Community Goal)": {
+      "difficulty": "Medium",
+      "note": [
+        "Complete F2 Dungeon Runs"
+      ],
+      "guide": [
+        "This needs Combat 15 and a completion",
+        "of the 2 previous floors to enter.",
+        "To efficiently grind this, you should",
+        "get help from Party Finder/Friends."
+      ]
+    },
+    "Enderman Slayer (Community Goal)": {
+      "difficulty": "Easy",
+      "note": [
+        "Kill Endermen"
+      ],
+      "guide": [
+        "You will need Combat 12 for this.",
+        "Getting a Void Sword and Ender Armor",
+        "will make progress in this easier."
+      ]
+    },
+    "Hunter (Community Goal)": {
+      "difficulty": "Easy",
+      "note": [
+        "Collect pelts"
+      ],
+      "guide": [
+        "You should use SkyHanni's Trapper features",
+        "to make this easier. Use /warp trapper",
+        "to get back to Trevor whenever you want.",
+        "You will need a bow for this."
+      ]
+    },
+    "Lucky Looter (Community Goal)": {
+      "difficulty": "Medium",
+      "note": [
+        "Collect rare drops"
+      ],
+      "guide": [
+        "Carrots and potatoes from killing",
+        "Zombies in graveyard do count.",
+        "You can also kill Endermen in the End",
+        "for this for more Combat XP.",
+        "You'll want to get the highest Looting",
+        "and Luck enchant as you can on your weapon",
+        "for this for more frequent drops."
+      ]
+    },
+    "A Real Head Scratcher": {
+      "difficulty": "Easy",
+      "note": [
+        "Solve the Puzzler's Quest"
+      ],
+      "guide": [
+        "For this you need access to the Dwarven Mines.",
+        "In case you struggle with this, consult the Wiki",
+        "or make use of Skyblockers Puzzler Solver."
+      ]
+    },
+    "Bone Collector": {
+      "difficulty": "Hard",
+      "note": [
+        "60k Bone Collection"
+      ],
+      "guide": [
+        "Kill Gravel Skeletons in the Spiders Den",
+        "for the first bones.",
+        "You might want to use as many minions",
+        "as you have access to for this.",
+        "Don't forget to fuel the minions,",
+        "give them storages and collect them in time.",
+        "Don't forget to buy the daily bones from",
+        "the Adventurer for easy early crafts."
+      ]
+    },
+    "Podium Position": {
+      "difficulty": "Easy",
+      "note": [
+        "Obtain a Bronze+ medal from Jacobs Contest"
+      ],
+      "guide": [
+        "Do contests like Wheat, Potato or Carrot.",
+        "You can also try to utilize pests to help here."
+      ]
+    },
+    "Fashionable": {
+      "difficulty": "Medium",
+      "note": [
+        "18 Armor Sets"
+      ],
+      "guide": [
+        "Craft Leather, Iron, Gold and Diamond Armor",
+        "Collect Ender Armor from The End (8 pieces)",
+        "Craft Leaflet, Farm Suit, Mushroom, Cactus",
+        "and Pumpkin Armor.",
+        "Buy Squire, Rosetta's, Celeste, Mercenary and",
+        "Starlight Armor from Rosetta aswell as Angler Armor",
+        "(8 pieces) from the Fishing Merchant,",
+        "Chainmail Armor from the Iron Forger and",
+        "Canopy Armor from Amaury. You should also",
+        "collect the armor from the Foraging Questline."
+      ]
+    },
+    "Minion Machine": {
+      "difficulty": "Easy",
+      "note": [
+        "25 unique Minions"
+      ],
+      "guide": [
+        "Craft some easy minions while also getting",
+        "those that will help with this Bingo.",
+        "Use NPC shops to buy materials for easy crafts."
+      ]
+    },
+    "I Am Speed": {
+      "difficulty": "Easy",
+      "note": [
+        "250 Speed"
+      ],
+      "guide": [
+        "Buy the Rogue Sword from",
+        "the Weaponsmith for 100 coins.",
+        "Right click it to gain +100 Speed,",
+        "or just wait for a splash.",
+        "Depending on your Bingo Rank, Alixers",
+        "Splash might also be enough for this."
+      ]
+    },
+    "Friend Of The Seas": {
+      "difficulty": "Medium",
+      "note": [
+        "Equip a Common Dolphin"
+      ],
+      "guide": [
+        "This unlocks after summoning",
+        "250 Sea Creatures yourself."
+      ]
+    },
+    "Diamond Collector": {
+      "difficulty": "Medium",
+      "note": [
+        "40k Diamond Collection"
+      ],
+      "guide": [
+        "Mine Pure Diamonds in the Dwarven Mines",
+        "with a Fortune 3+ pickaxe.",
+        "You might want to use as many minions",
+        "as you have access to for this.",
+        "Remember to put a compactor in the minions",
+        "when you plan on leaving for a while.",
+        "Don't forget to fuel the minions,",
+        "give them storages and collect them in time."
+      ]
+    },
+    "Cheetah": {
+      "difficulty": "Medium",
+      "note": [
+        "Obtain a Cheetah Talisman"
+      ],
+      "guide": [
+        "Talk to Guildford in the Dungeon Hub",
+        "and complete 4/4 objectives of any 3 races.",
+        "Don't forget to talk to Guildford",
+        "after each run you do."
+      ]
+    },
+    "Petsitter": {
+      "difficulty": "Easy",
+      "note": [
+        "Upgrade a pet with Kat"
+      ],
+      "guide": [
+        "Craft a common Jerry Pet (1 Egg which has 30%",
+        "chance to drop from killing Chickens, and 8",
+        "Move Jerry) and upgrade it at Kat. It costs",
+        "750 coins and 1 Move Jerry and takes 10 seconds",
+        "to upgrade."
+      ]
+    },
+    "Amber Crystal": {
+      "difficulty": "Medium",
+      "note": [
+        "Grab an Amber Crystal"
+      ],
+      "guide": [
+        "For this you'll need HotM 4 and a Goblin Egg.",
+        "Ideally you want help from others to find",
+        "The Queen and The Goblin King in the Crystal Hollows.",
+        "You then need to give the Egg to the King",
+        "and steal the Queen's Crystal."
+      ]
+    },
+    "Miner": {
+      "difficulty": "Easy",
+      "note": [
+        "Reach Mining 5"
+      ],
+      "guide": [
+        "This is a Side Product of unlocking",
+        "the Dwarven Mines. You can also",
+        "go for this by mining sand in the Desert",
+        "with an Efficiency 5 Gold Shovel."
+      ]
+    },
+    "Healthy": {
+      "difficulty": "Easy",
+      "note": [
+        "500 Health"
+      ],
+      "guide": [
+        "Wear armor enchanted with Growth 5 ",
+        "(Enchanting Level 5), preferably Ender Armor",
+        "while you're in The End.",
+        "Applying Growth 5 costs 50 Levels each.",
+        "If you still struggle, reforge your",
+        "armor to Titanic."
+      ]
+    },
+    "Skill Average": {
+      "difficulty": "Medium",
+      "note": [
+        "Skill Average of 14"
+      ],
+      "guide": [
+        "To help with this, try to make bigger crafts",
+        "by hand for Carpentry levels.",
+        "Also do your daily experiments and make sure",
+        "to have a pet active at all times",
+        "(any pet works, even level 100)."
+      ]
+    },
+    "Commission Master": {
+      "difficulty": "Easy",
+      "note": [
+        "Complete 8 Commissions"
+      ],
+      "guide": [
+        "Do your daily commissions in the Dwarven Mines",
+        "(4 per day). You will need Mining 12 for this.",
+        "Can also be completed in the Crystal Hollows,",
+        "though it might be harder to do so."
+      ]
+    },
+    "Dirty Reforger": {
+      "difficulty": "Easy",
+      "note": [
+        "Dirty Reforge"
+      ],
+      "guide": [
+        "Buy a Dirt Bottle (100k) from the Smithmonger in the Hub",
+        "and reforge a weapon with it.",
+        "Make sure to NOT shift-click it out",
+        "of the menu after applying!"
+      ]
+    },
+    "Bedazzled": {
+      "difficulty": "Medium",
+      "note": [
+        "17 unique Accessories"
+      ],
+      "guide": [
+        "List of more than 17 talismans:",
+        "  Buy all 6 Talismans from the Adventurer in The Hub (26k)",
+        "Collection Talismans:",
+        "  Farming Talisman, Vaccine Talisman,",
+        "  Gravity Talisman, Talisman of Coins, Magnetic Talisman,",
+        "  Wood Affinity Talisman, Speed Talisman, Potion Affinity Talisman",
+        "  and all the Compactor Talismans",
+        "Others:",
+        "  Archaeologists Compass, Mediocre Ring of Love, King Talisman,",
+        "  Campfire Initiate Badge, Cat Talisman, Spider Talisman,",
+        "Don't forget to take the 4 Bonus accessory bag slots from",
+        "the Redstone Miner, he needs 1920 Redstone in total."
+      ]
+    },
+    "Mushroom Collector": {
+      "difficulty": "Medium",
+      "note": [
+        "40k Mushroom Collection"
+      ],
+      "guide": [
+        "For this you can either go for Garden Level 9",
+        "(full plot needs 304 red and brown mushrooms),",
+        "or use an axe with Silk Touch and mine the mushroom blocks",
+        "on the Desert Island.",
+        "If you use the Garden, you might have to collect some",
+        "mushrooms outside of it after hitting the required amount."
+      ]
+    },
+    "Fisherman": {
+      "difficulty": "Easy",
+      "note": [
+        "Wear 4/8 Angler Armor"
+      ],
+      "guide": [
+        "You can buy this for 400 coins",
+        "from the Fish Merchant in the Hub"
+      ]
+    },
+    "Divan's Chance": {
+      "difficulty": "Hard",
+      "note": [
+        "Do a Nucleus Run"
+      ],
+      "guide": [
+        "For this you will need 1 of each of the following Crystals:",
+        "Amethyst: Jungle Key and Temple Run",
+        "     (the key can be obtained from Odawa as Garden Visitor,",
+        "      or be bought from her in the Crystal Hollows)",
+        "Jade: Divan Mines and find all the tools",
+        "Amber: Find King, give him 1 goblin egg and find the Queen",
+        "Sapphire Crystal: 6 Robot Parts , give them to Professor Robot",
+        "     (Electron Transmitter, FTX 3070, Robotron Reflector,",
+        "      Superlite Motor, Control Switch, Synthetic Heart)",
+        "Topaz: Kill the Bal and get the Crystal after it dies,",
+        "       you need to hit it at least once",
+        "§lFor all of this you will need HotM 4."
+      ]
+    }
+  }
+}
