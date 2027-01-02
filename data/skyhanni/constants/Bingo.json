@@ -1,0 +1,311 @@
+{
+  "bingo_tips": {
+    "Goblin Slayer (Community Goal)": {
+      "difficulty": "Medium",
+      "note": [
+        "Kill Goblins"
+      ],
+      "guide": [
+        "For this you need access to the Dwarven Mines",
+        "and a combat set like Ender Armor and a Void Sword."
+      ]
+    },
+    "A Hard Day's Work (Community Goal)": {
+      "difficulty": "Easy",
+      "note": [
+        "Collect Jacobs Tickets from contests"
+      ],
+      "guide": [
+        "To get easy progress in this do",
+        "contests like Wheat, Potato",
+        "or Carrot as those are easy",
+        "Bronze or Silver Medals to get.",
+        "You can also try to utilize pests to help here."
+      ]
+    },
+    "Revenant Horror (Community Goal)": {
+      "difficulty": "Easy",
+      "note": [
+        "Kill t2 Revenant Horror Bosses"
+      ],
+      "guide": [
+        "Ideally you'd want Ender Set",
+        "with a Void Sword for this."
+      ]
+    },
+    "KABOOM! (Community Goal)": {
+      "difficulty": "Easy",
+      "note": [
+        "Blow up crypts in dungeons"
+      ],
+      "guide": [
+        "For this you will need Combat 15.",
+        "To blow up crypts you can use",
+        "class abilities (Tank, Archer, Mage)",
+        "and/or Superboom TNTs that drop",
+        "from slaying Minibosses in dungeons",
+        "and can be bought from Walther in",
+        "The Deep Caverns or Ophelia in",
+        "The Dungeon Hub."
+      ]
+    },
+    "Bait (Community Goal)": {
+      "difficulty": "Easy",
+      "note": [
+        "Deposit Chum in Chum Buckets"
+      ],
+      "guide": [
+        "For this you need to place down a Chum Bucket",
+        "while fishing. It's recommended to use a Chum Sinker",
+        "on your rod as this will gain quicker progress.",
+        "Purchase it from Moby on the Desert Island.",
+        "§cDon't forget to actually deposit the Chum you fish ;)"
+      ]
+    },
+    "Fisherman": {
+      "difficulty": "Easy",
+      "note": [
+        "Wear 4/8 Angler Armor"
+      ],
+      "guide": [
+        "You can buy this for 400 coins",
+        "from the Fish Merchant in the Hub"
+      ]
+    },
+    "Rotten Flesh Collector": {
+      "difficulty": "Medium",
+      "note": [
+        "60k Rotten Flesh Collection"
+      ],
+      "guide": [
+        "Kill Zombies in The Hub to unlock Zombie Minions.",
+        "Buy the daily Rotten Flesh from the Adventurer in The Hub",
+        "and place them on your island. Give them the best fuel",
+        "and storage that you have access to and collect in time."
+      ]
+    },
+    "Miner": {
+      "difficulty": "Easy",
+      "note": [
+        "Reach Mining 5"
+      ],
+      "guide": [
+        "This is a Side Product of unlocking",
+        "the Dwarven Mines. You can also",
+        "go for this by mining sand in the Desert",
+        "with an Efficiency 5 Gold Shovel."
+      ]
+    },
+    "Minion Machine": {
+      "difficulty": "Easy",
+      "note": [
+        "100 unique Minions"
+      ],
+      "guide": [
+        "Craft some easy minions while also getting",
+        "those that will help with this Bingo.",
+        "Use NPC shops to buy materials for easy crafts."
+      ]
+    },
+    "Potato Collector": {
+      "difficulty": "Medium",
+      "note": [
+        "130k Potato collection"
+      ],
+      "guide": [
+        "Optimal tool:",
+        "Advanced Gardening Hoe (25 copper)",
+        "Make a full plot of potatoes (7896 needed)",
+        "in The Garden (SkyBlock Level 5)",
+        "Get the potatoes to plant from The Barn."
+      ]
+    },
+    "Strongman": {
+      "difficulty": "Medium",
+      "note": [
+        "160 strength"
+      ],
+      "guide": [
+        "Get yourself a splash, equip a Bingo Pet",
+        "and get the cake buff by eating the cakes",
+        "on skyerzz's or prtl's island.",
+        "If this doesn't finish it, get a Void Sword (200k) in the End",
+        "and hold it while some Ender Armor and/or Equipment."
+      ]
+    },
+    "A Lost Cause": {
+      "difficulty": "Medium",
+      "note": [
+        "Kill a Lost Adventurer"
+      ],
+      "guide": [
+        "Start an Entrance floor and play Mage/Tank/Berserker to use",
+        "the classes abilities to kill a Lost Adventurer.",
+        "You only need to get the last hit",
+        "on it to count, so you can get help from your team.",
+        "You need Combat Level 15 to join a Dungeon."
+      ]
+    },
+    "Cocoa Beans Collector": {
+      "difficulty": "Medium",
+      "note": [
+        "185k Cocoa Beans collection"
+      ],
+      "guide": [
+        "Optimal tool:",
+        "Advanced Gardening Axe (25 copper)",
+        "Make a full plot of Cocoa Beans (16716 needed",
+        "or 105 enchanted) in The Garden (SkyBlock Level 5).",
+        "You will need Garden Level 8.",
+        "Get the Cocoa Beans to plant from The Desert Island."
+      ]
+    },
+    "Hot Trails": {
+      "difficulty": "Easy",
+      "note": [
+        "Obtain a Campfire Cultist Badge I"
+      ],
+      "guide": [
+        "For this you'll need to beat 9 tiers of the Campfire",
+        "Challenge in the Park. You'll need Mushroom armor with",
+        "Growth 5, 160 Dark Oak Wood and 1,000 Spruce Wood."
+      ]
+    },
+    "Fairy Finder": {
+      "difficulty": "Easy",
+      "note": [
+        "Find 25 Fairy Souls"
+      ],
+      "guide": [
+        "Collect those you run along while doing other goals.",
+        "If you have trouble check TimeDeo's fairy soul tutorial",
+        "on YouTube or use SkyHanni's Fairy Soul Finder."
+      ]
+    },
+    "Dwarves Defender": {
+      "difficulty": "Medium",
+      "note": [
+        "Kill 25 Goblins during a Goblin Raid"
+      ],
+      "guide": [
+        "Kill Goblins in the Goblin Burrows",
+        "while an event is going on.",
+        "You need Mining Level 12 for this."
+      ]
+    },
+    "Ferocious": {
+      "difficulty": "Easy",
+      "note": [
+        "3 Ferocity"
+      ],
+      "guide": [
+        "Craft a Bottle of Sand (Tier 9/50k)",
+        "and reforge an uncommon+ weapon with it."
+      ]
+    },
+    "Rock Solid": {
+      "difficulty": "Easy",
+      "note": [
+        "Equip an Uncommon+ Rock Pet"
+      ],
+      "guide": [
+        "You can purchase the Common one from",
+        "Old Man Limestone in the Golemforge.",
+        "Upgrade it with Kat for a Small Andesite Chunk",
+        "and a day of waiting time.",
+        "Don't forget to equip the pet ;)"
+      ]
+    },
+    "I've got Chills!": {
+      "difficulty": "Medium",
+      "note": [
+        "Wear 4/4 Glacite Armor"
+      ],
+      "guide": [
+        "Glacite Armor drops from Glacite Walkers",
+        "in the Dwarven Mines. Keep in mind that those",
+        "can only be damaged with a pickaxe, so enchant yours",
+        "with Looting 5+."
+      ]
+    },
+    "Extra Storage": {
+      "difficulty": "Hard",
+      "note": [
+        "Craft a Large Storage"
+      ],
+      "guide": [
+        "Optimal tool:",
+        "Treecapitator with Efficiency 5",
+        "Reforges: Double-Bit or Lush",
+        "Get Haste 3 from a splash to instamine wood",
+        "Costs 256 Enchanted Oak Wood to craft and",
+        "unlocks at Oak Wood Collection 9 (30k).",
+        "You should also consider getting gear from",
+        "Galatea like Canopy Armor."
+      ]
+    },
+    "Commission Master": {
+      "difficulty": "Easy",
+      "note": [
+        "Complete 15 Commissions"
+      ],
+      "guide": [
+        "Do your daily commissions in the Dwarven Mines",
+        "(4 per day). You will need Mining 12 for this.",
+        "Can also be completed in the Crystal Hollows,",
+        "though it might be harder to do so."
+      ]
+    },
+    "Now We're In Business": {
+      "difficulty": "Easy",
+      "note": [
+        "Craft a Diamond Spreading"
+      ],
+      "guide": [
+        "This unlocks at 5k Diamond Collection.",
+        "Make Use of the Pure Diamonds in the Dwarven Mines",
+        "for this. You'll also need 8 Vines."
+      ]
+    },
+    "Taking Flight": {
+      "difficulty": "Medium",
+      "note": [
+        "Consume a Mystical Mushroom Soup"
+      ],
+      "guide": [
+        "This unlocks at 10k Mushroom Collection.",
+        "You can get that by farming the Mushrooms",
+        "in the Mushroom Desert.",
+        "For the Enchanted Glowstone you'll need",
+        "to either farm Witches on your island",
+        "to unlock the minion or get Combat 22",
+        "and mine it yourself."
+      ]
+    },
+    "Taking Flight": {
+      "difficulty": "Medium",
+      "note": [
+        "Consume a Magical Mushroom Soup"
+      ],
+      "guide": [
+        "This unlocks at 1k Mushroom Collection.",
+        "You can get that by farming the Mushrooms",
+        "in the Mushroom Desert.",
+        "Obtain the needed Glowstone by buying a",
+        "Glowstone Block from the Builder and breaking",
+        "it on your island."
+      ]
+    },
+    "Search And Rescue": {
+      "difficulty": "Easy",
+      "note": [
+        "Give Fetchur what he desires"
+      ],
+      "guide": [
+        "Use the wiki to figure out what Fetchur asks for.",
+        "You will need to get into Dwarven Mines to be",
+        "able to even talk to him."
+      ]
+    }
+  }
+}
